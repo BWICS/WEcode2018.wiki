@@ -3,13 +3,13 @@ Welcome to the WEcode2018 wiki!
 
 ### Tentative list
 
-0. Laura
-1. Cory 
-2. Beleicia 
-3. Alexandra Gross
-4. Vanessa Apira
-5. Jhadha King
-6. Ellen Pham
+ 0. Laura
+ 1. Cory 
+ 2. Beleicia 
+ 3. Alexandra Gross
+ 4. Vanessa Apira
+ 5. Jhadha King
+ 6. Ellen Pham
 
 
 
@@ -20,7 +20,7 @@ Welcome to the WEcode2018 wiki!
 
 
 
-
+**Header 1 Email from organizers
 From: Alexa L Jan <ajan@mit.edu>
 Subject: WECode Invitation
 Date: October 17, 2017 at 7:11:54 PM EDT
