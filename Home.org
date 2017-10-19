@@ -1,7 +1,7 @@
 Welcome to the WEcode2018 wiki!
 
 
-### Tentative list
+** Tentative list
 
  0. Laura
  1. Cory 
@@ -20,7 +20,7 @@ Welcome to the WEcode2018 wiki!
 
 
 
-** Header 1 Email from organizers
+** Email from organizers
 
 From: Alexa L Jan <ajan@mit.edu>
 Subject: WECode Invitation
