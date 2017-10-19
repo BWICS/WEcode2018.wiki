@@ -20,7 +20,8 @@ Welcome to the WEcode2018 wiki!
 
 
 
-**Header 1 Email from organizers
+** Header 1 Email from organizers
+
 From: Alexa L Jan <ajan@mit.edu>
 Subject: WECode Invitation
 Date: October 17, 2017 at 7:11:54 PM EDT
