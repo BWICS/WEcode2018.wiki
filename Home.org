@@ -1,5 +1,5 @@
 Welcome to the WEcode2018 wiki!
-
+To see important info regarding scholarships click [[https://github.com/BWICS/WEcode2018/wiki/Important-Websites][here]]
 
 ** Tentative list
 
